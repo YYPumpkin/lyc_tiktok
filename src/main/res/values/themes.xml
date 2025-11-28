@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- App 的主主题 -->
+    <style name="Theme.MyApplication" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- 可以先不自定义任何颜色，保持最简，保证不再报错 -->
+        <!-- 后面想调色再慢慢加 -->
+    </style>
+
+</resources>
